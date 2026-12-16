@@ -1,0 +1,6 @@
+{
+  "name": "BON VOYAGE",
+  "description": "Weather-aware truck routing platform that evaluates route alternatives, checkpoint ETAs, weather forecasts, and load-specific driving risks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
