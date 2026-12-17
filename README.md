@@ -1,3 +1,4 @@
+
 # BON VOYAGE — Weather-Aware Truck Routing Platform
 
 BON VOYAGE is a full-stack commercial truck routing and weather-risk evaluation platform built with **React + Vite + Tailwind CSS + React Leaflet** on the frontend and **Python + Django + Django REST Framework + SQLite** on the backend.
